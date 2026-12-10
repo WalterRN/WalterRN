@@ -6,7 +6,6 @@
 
 - 🎓 Estudante de Desenvolvimento — explorando Js com muita curiosidade  
 - 🏗️ Engenheiro Civil nas horas que não estou codando  
-- 🚀 Tentando transformar ideias em apps (e apps em projetos que funcionam!)  
 - ☕ Sobrevivente à base de café, bugs e vontade de aprender  
 
 
